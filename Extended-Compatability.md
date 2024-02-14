@@ -1,1 +1,0 @@
-This page will provide a list of all mods patched, and what each patch entails.
