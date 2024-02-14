@@ -88,6 +88,26 @@ Either purposely excluded, or may get added into this at a later date. Or altern
 
 **Question:** 
 
+Is this compatible with X biome mod?
+
+**Answer:**
+
+Yes, but due to the way ashland biomes are generated you may miss out on certain modded biomes.
+
+***
+
+**Question:** 
+
+I've tried to a few different seeds and didn't find X ashland biome.
+
+**Answer:**
+
+Same as above. Due to the way ashland biomes are generated I can't guarantee any single seed will have every single biome.
+
+***
+
+**Question:** 
+
 
 
 **Answer:**
