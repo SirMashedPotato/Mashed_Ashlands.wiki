@@ -9,7 +9,7 @@ There's a whole bunch of mods that allow you to make edits and changes that I ma
 * [Choose Wild Plant Spawns:](https://steamcommunity.com/sharedfiles/filedetails/?id=2564446762) Allows you to add plants to ashland biomes, or add ashland plants to other biomes.
 * [Make Anything Buildable:](https://steamcommunity.com/sharedfiles/filedetails/?id=2804579809) Allows you to make something buildable that isn't already.
 * [Make Anything Craftable:](https://steamcommunity.com/sharedfiles/filedetails/?id=2802770242) Allows you to make something craftable that isn't already.
-* [Resource Dictionary:](https://steamcommunity.com/sharedfiles/filedetails/?id=2817607528) Allows you to make specific defs interchangeable
+* [Resource Dictionary:](https://steamcommunity.com/sharedfiles/filedetails/?id=2817607528) Allows you to make specific defs interchangeable.
 
 ***
 
