@@ -9,6 +9,7 @@ Change/patch/remove/separate X me.
 
 **Answer:** 
 
+* Check the mod settings menu for this mod.
 * [Cherry Picker:](https://steamcommunity.com/sharedfiles/filedetails/?id=2633276599) Allows you to disable defs you don't like.
 * [Choose Wild Animal Spawns:](https://steamcommunity.com/sharedfiles/filedetails/?id=2564042934) Allows you to add animals to ashland biomes, or add ashland animals to other biomes.
 * [Choose Wild Plant Spawns:](https://steamcommunity.com/sharedfiles/filedetails/?id=2564446762) Allows you to add plants to ashland biomes, or add ashland plants to other biomes.
@@ -20,10 +21,12 @@ This doesn't mean you can't request changes, edits, or patches. But if it's some
 
 ***
 
+**Question:** 
 
-Q: Specifically which MorrowRim mods are rendered obsolete and/or incompatible with this mod?
+Specifically which MorrowRim mods are rendered obsolete and/or incompatible with this mod?
 
-A: The below mods, and any mods that require them:
+**Answer:** 
+
 * The original MorrowRim
 * MorrowRim Ashland Swamp
 * MorrowRim Volcanic Ashlands
@@ -37,39 +40,57 @@ A: The below mods, and any mods that require them:
 * MorrowRim Scuttle
 * MorrowRim Alcohol Remade
 
-Q: Which ESCP/MorrowRim mods does this patch?
+Any mods that explicitly require any of the above will also be incompatible.
 
-A: The below mods:
-**ESCP Spriggan**
-**ESCP Dunmer**
-**ESCP Maormer**
-**ESCP Necromantic Thralls**
-**ESCP Trolls**
-**MorrowRim Ashlander Xenotype**
-**MorrowRim Bloodmoon**
-**MorrowRim Bonewalkers**
-**MorrowRim Dunmer Styles**
-**MorrowRim Sound Patch**
-**MorrowRim Telvanni Spiders**
-**MorrowRim Telvanni Technology**
-**MorrowRim The Sixth House**
+***
 
-Q: Can you make ashland biomes generate like regular biomes?
+**Question:** 
 
-A: I like how it is.
+What happens if I ignore the warning in RimPy and use any of the above mods alongside Ashlands?
 
-Q: Where are kwama nests?
+**Answer:**
 
-A: They negatively impacted performance too much, and the code was pretty much janked together. In the interest of actually getting this mod released, I decided not to include them.
+Chances are you'll just end up with duplicate content that doesn't interact with Ashlands. However I will not provide support for any issues encountered.
 
-Q: Where is X other thing missing from the original / incorporated mod?
+***
 
-A: Either purposely excluded, or may get added into this at a later date. Or alternatively I just forgot about it.
+**Question:** 
 
-Q: I can't use parasol wood as fuel?
+What about the other ESCP/MorrowRim mods, can I use them with Ashlands?
 
-A: No, as the description states it is completely ineffective as fuel. If the other sources of wood aren't enough for you then you can install SYR Fuel Filter, which lets you use anything with the woody stuff type as fuel.
+**Answer:**
 
-Q: Will more be added / Is this finished?
+If they aren't explicitly mentioned as being incompatible, then yes you can use them with Ashlands.
 
-A: The mod can be considered finished in it's current form. There's other biome ideas I would like to explore, but as stated above I wanted to actually get this released before the world ends.
+***
+
+**Question:** 
+
+Where are kwama nests?
+
+**Answer:**
+
+They negatively impacted performance too much, and the code was pretty much janked together. In the interest of actually getting this mod released, I decided not to include them.
+
+***
+
+**Question:** 
+
+Where is X other thing missing from the original / incorporated mod?
+
+**Answer:**
+
+Either purposely excluded, or may get added into this at a later date. Or alternatively I just forgot about it.
+
+***
+
+**Question:** 
+
+I can't use parasol wood as fuel?
+
+**Answer:**
+
+No, as the description states it is completely ineffective as fuel. If the other sources of wood aren't enough for you then you can use [LWM's Fuel Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=2461634904), which lets you use anything with the woody stuff type as fuel.
+
+***
+
