@@ -3,13 +3,20 @@ A repository of questions that probably haven't been asked yet.
 
 ***
 
-There's a whole bunch of mods that allow you to make edits and changes that I may refuse to make myself. This doesn't mean you can't request changes, edits, and patches. But if it's something I'm not interested in doing, then one of the below mods may help you.
+**Question:** 
+
+Change/patch/remove/separate X me.
+
+**Answer:** 
+
 * [Cherry Picker:](https://steamcommunity.com/sharedfiles/filedetails/?id=2633276599) Allows you to disable defs you don't like.
 * [Choose Wild Animal Spawns:](https://steamcommunity.com/sharedfiles/filedetails/?id=2564042934) Allows you to add animals to ashland biomes, or add ashland animals to other biomes.
 * [Choose Wild Plant Spawns:](https://steamcommunity.com/sharedfiles/filedetails/?id=2564446762) Allows you to add plants to ashland biomes, or add ashland plants to other biomes.
 * [Make Anything Buildable:](https://steamcommunity.com/sharedfiles/filedetails/?id=2804579809) Allows you to make something buildable that isn't already.
 * [Make Anything Craftable:](https://steamcommunity.com/sharedfiles/filedetails/?id=2802770242) Allows you to make something craftable that isn't already.
 * [Resource Dictionary:](https://steamcommunity.com/sharedfiles/filedetails/?id=2817607528) Allows you to make specific defs interchangeable.
+
+This doesn't mean you can't request changes, edits, or patches. But if it's something I'm not interested in doing, then one of the aforementioned mods may help you.
 
 ***
 
