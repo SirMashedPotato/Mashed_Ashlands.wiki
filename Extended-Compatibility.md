@@ -1,0 +1,18 @@
+[Heruan, Keepers of Memories:](https://steamcommunity.com/sharedfiles/filedetails/?id=2810613161)
+* **[XPath]** Patch to add 50% ash resistance to `Heruan_Helmet`
+
+[Zombieland](https://steamcommunity.com/sharedfiles/filedetails/?id=928376710)
+* **[XPath]** Patch to add 100% ash resistance to `BaseZombie` abstract def
+
+[Typhon](https://steamcommunity.com/sharedfiles/filedetails/?id=2752054193)
+* **[XPath]** Patch to add 100% ash resistance to `TyphonThingBase` abstract def
+
+[Medieval Overhaul:](https://steamcommunity.com/sharedfiles/filedetails/?id=2553700067)
+* **[XPath]** Patch to allow the use of `Mashed_Ashlands_RawMeadowRye` and `Mashed_Ashlands_RawWickwheat` for the `DankPyon_CraftFlour` and `DankPyon_CraftFlourBulk` recipes
+* **[XPath]** Patch to allow the use of `Mashed_Ashlands_RawMarshmerrow` for the `DankPyon_CraftSugar` and `DankPyon_CraftSugarBulk` recipes
+* **[XPath]** Patch to give 100% `Mashed_Ashlands_AshResistance` to `DankPyon_SchratBase`
+* **[MayRequire]** All recipes are available at appropriate rustic workbenches
+* **[MayRequire]** Ash terrain has the `DankPyon_GrowSoilVine` affordance
+* **[MayRequire]** Cnidarian animals do not give either bone or fat when butchered
+* **[MayRequire]** Insect animals do not give bone when butchered
+
