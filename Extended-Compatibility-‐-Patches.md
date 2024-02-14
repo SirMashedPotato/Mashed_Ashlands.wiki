@@ -17,6 +17,7 @@
 * **[XPath]** Patch to allow the use of `Mashed_Ashlands_RawMeadowRye` and `Mashed_Ashlands_RawWickwheat` for the `DankPyon_CraftFlour` and `DankPyon_CraftFlourBulk` recipes
 * **[XPath]** Patch to allow the use of `Mashed_Ashlands_RawMarshmerrow` for the `DankPyon_CraftSugar` and `DankPyon_CraftSugarBulk` recipes
 * **[XPath]** Patch to give 100% `Mashed_Ashlands_AshResistance` to `DankPyon_SchratBase`
+* **[XPath]** Patch to change `Mashed_Ashlands_MakeWoodFromCorkbulb` recipes to give `DankPyon_RawWood`
 * **[MayRequire]** All recipes are available at appropriate rustic workbenches
 * **[MayRequire]** Ash terrain has the `DankPyon_GrowSoilVine` affordance
 * **[MayRequire]** Cnidarian animals do not give either bone or fat when butchered
