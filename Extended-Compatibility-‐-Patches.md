@@ -29,3 +29,23 @@
 
 ***
 
+[Android Tiers Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2917948202)
+* **[XPath]** Patch to add 100% ash resistance to `ATR_BaseMechanicalPawn` abstract def
+* **[XPath]** Patch to add `treatAsMechanical` to `ATR_Tier1Android` and `ATR_Tier2Android`
+* **[XPath]** Patch to add 100% ash resistance to `ATR_MechanicalAnimalThingBase` abstract def
+* **[XPath]** Patch to add `treatAsMechanical` to `ATR_MechanicalAnimalThingBase`
+
+***
+
+[MH: Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=2974546748)
+* **[XPath]** Patch to add 100% ash resistance to `ATR_Tier1Android` and `ATR_Tier2Android`
+* **[XPath]** Patch to add `treatAsMechanical` to `ATR_Tier1Android` and `ATR_Tier2Android`
+
+***
+
+[MH: Android Tiers Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2974536022)
+* **[XPath]** Patch to add 100% ash resistance to `ATR_BaseMechanicalPawn` abstract def
+* **[XPath]** Patch to add 100% ash resistance to `ATR_MechanicalAnimalThingBase` abstract def
+* **[XPath]** Patch to add `treatAsMechanical` to `ATR_MechanicalAnimalThingBase`
+
+***
