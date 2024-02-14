@@ -92,7 +92,7 @@ Is this compatible with X biome mod?
 
 **Answer:**
 
-Yes, but due to the way ashland biomes are generated you may miss out on certain modded biomes.
+Probably, but due to the way ashland biomes are generated you may miss out on certain modded biomes.
 
 ***
 
