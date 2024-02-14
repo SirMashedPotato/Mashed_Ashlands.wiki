@@ -19,7 +19,7 @@ Change/patch/remove/separate X me.
 * [Resource Dictionary:](https://steamcommunity.com/sharedfiles/filedetails/?id=2817607528) Allows you to make specific defs interchangeable.
 * [WorldEdit 2.0:](https://steamcommunity.com/sharedfiles/filedetails/?id=2314163152) Allows you to place ashland biomes wherever you want.
 
-This doesn't mean you can't request changes, edits, or patches. But if it's something I'm not interested in doing, then one of the aforementioned mods may help you.
+This doesn't mean you can't request changes, edits, or patches. But if it's something I'm not interested in doing, then one of the aforementioned mods may help you. Or alternatively, you could use this as an opportunity to learn how to make RimWorld mods.
 
 ***
 
