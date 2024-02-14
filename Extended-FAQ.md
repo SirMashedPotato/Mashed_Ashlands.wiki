@@ -58,6 +58,16 @@ Chances are you'll just end up with duplicate content that doesn't interact with
 
 **Question:** 
 
+What happens if I switch from MorrowRim to Ashlands mid save?
+
+**Answer:**
+
+If you're using the MorrowRim biome mods, then probably something quite bad. Any of the non-biome mods, best case scenario you have stuff disappear. You can try using [Mid-Save Saver](https://steamcommunity.com/sharedfiles/filedetails/?id=2921585989), but don't ask anyone for help if something goes wrong.
+
+***
+
+**Question:** 
+
 What about the other ESCP/MorrowRim mods, can I use them with Ashlands?
 
 **Answer:**
