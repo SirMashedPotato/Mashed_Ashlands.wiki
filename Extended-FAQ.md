@@ -118,6 +118,16 @@ Same as above. Due to the way ashland biomes are generated I can't guarantee any
 
 **Question:** 
 
+Scuttle doesn't interact with insect meat eating precepts etc.
+
+**Answer:**
+
+There's no middle ground due to the way it's all coded. Scuttle is meant to make insect meat more palatable, so it's staying as is.
+
+***
+
+**Question:** 
+
 
 
 **Answer:**
