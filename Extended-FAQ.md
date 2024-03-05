@@ -128,6 +128,16 @@ There's no middle ground due to the way it's all coded. Scuttle is meant to make
 
 **Question:** 
 
+Does this mod limit tech to Neolithic/Medieval?
+
+**Answer:**
+
+Sir, this is a biome mod.
+
+***
+
+**Question:** 
+
 
 
 **Answer:**
