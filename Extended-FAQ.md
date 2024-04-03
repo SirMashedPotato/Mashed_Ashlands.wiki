@@ -17,6 +17,7 @@ Change/patch/remove/separate X me.
 * [Make Anything Buildable:](https://steamcommunity.com/sharedfiles/filedetails/?id=2804579809) Allows you to make something buildable that isn't already.
 * [Make Anything Craftable:](https://steamcommunity.com/sharedfiles/filedetails/?id=2802770242) Allows you to make something craftable that isn't already.
 * [Resource Dictionary:](https://steamcommunity.com/sharedfiles/filedetails/?id=2817607528) Allows you to make specific defs interchangeable.
+* [WeatherControl:](https://steamcommunity.com/sharedfiles/filedetails/?id=3047040031) Allows you to modify the weather that can occur for biomes. Just be aware some of the weather added in this mod is not meant to occur naturally.
 * [WorldEdit 2.0:](https://steamcommunity.com/sharedfiles/filedetails/?id=2314163152) Allows you to place ashland biomes wherever you want.
 
 This doesn't mean you can't request changes, edits, or patches. But if it's something I'm not interested in doing, then one of the aforementioned mods may help you. Or alternatively, you could use this as an opportunity to learn how to make RimWorld mods.
