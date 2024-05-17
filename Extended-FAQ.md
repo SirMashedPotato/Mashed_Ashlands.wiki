@@ -125,6 +125,14 @@ Scuttle doesn't interact with insect meat eating precepts etc.
 
 There's no middle ground due to the way it's all coded. Scuttle is meant to make insect meat more palatable, so it's staying as is.
 
+**Question:** 
+
+Raw ash fungus doesn't interact with fungus eating precepts etc.
+
+**Answer:**
+
+Same deal as above. Ash fungus is not meant to be disgusting, so it's staying as is.
+
 ***
 
 **Question:** 
