@@ -5,7 +5,7 @@ A repository of questions that probably haven't been asked yet.
 
 **Question:** 
 
-Change/patch/remove/separate X me.
+Change/patch/remove/separate X for me.
 
 **Answer:** 
 
