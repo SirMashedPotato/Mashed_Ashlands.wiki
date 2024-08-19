@@ -139,6 +139,16 @@ Same deal as above. Ash fungus is not meant to be disgusting, so it's staying as
 
 **Question:** 
 
+Parasol wood can't be used for X?
+
+**Answer:**
+
+That's either intentional, or 'fixing' it would be massive scope creep that I don't want to deal with. The mods linked at the top can help you, or maybe someone could make a patch mod.
+
+***
+
+**Question:** 
+
 Does this mod limit tech to Neolithic/Medieval?
 
 **Answer:**
